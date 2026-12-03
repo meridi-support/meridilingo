@@ -4,7 +4,7 @@ All notable changes to MeridiLingo are listed here.
 Live: [meridibrand.com/lingo](https://meridibrand.com/lingo)
 
 ---
-### ⭐ v1.5.1 — 2026-12-03
+## ⭐ v1.5.1 — 2026-12-03
 - New: ⭐ Word of the Week — one featured card at the top of the list each week
   - Tap "🔍 Find this card" to jump to it, "← Back to list" (or Esc) to return
   - Tap ✕ to hide it until the next word
