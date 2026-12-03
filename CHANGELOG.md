@@ -4,6 +4,14 @@ All notable changes to MeridiLingo are listed here.
 Live: [meridibrand.com/lingo](https://meridibrand.com/lingo)
 
 ---
+### ⭐ v1.5.1 — 2026-12-03
+- New: ⭐ Word of the Week — one featured card at the top of the list each week
+  - Tap "🔍 Find this card" to jump to it, "← Back to list" (or Esc) to return
+  - Tap ✕ to hide it until the next word
+  - Hidden while searching, filtering, or in After Dark
+- New: 🎄 Grinch — this week's word (Movie & Drama Lines, Dr. Seuss, 1957). Trivia: he was black and white in the original book and first turned green in the 1966 cartoon
+- Added 1 expression (921 → 922)
+  
 ## 💡 v1.5.0 — 2026-11-25
 - Added 152 expressions (769 → 921) — the biggest update yet
 - New: 💡 flip-card trivia — tap the 💡 on a card to flip it over and read the trivia on the back (smooth 3D flip). Tap ↩ to flip back
