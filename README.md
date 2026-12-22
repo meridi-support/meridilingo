@@ -16,9 +16,11 @@
 
 ## What is MeridiLingo?
 
-A free, browser-based English expression learning tool that lets you explore **900+ entries across 45 categories** — real-world expressions and AI prompts. From Dead Slang to Modern Slang, Movie & Drama Lines to Travel English, Common Mistakes to Play-by-Play Calls, Japanese Onomatopoeia to AI Prompt Vocabulary for image generation.
+A free, browser-based English expression learning tool that lets you explore **1,000+ entries across 45 categories** — real-world expressions and AI prompts. From Dead Slang to Modern Slang, Movie & Drama Lines to Travel English, Common Mistakes to Play-by-Play Calls, Japanese Onomatopoeia to AI Prompt Vocabulary for image generation.
 
 New expressions are added regularly — especially Modern Slang and the English you actually hear today.
+
+Built from real-life experience, through lots of trial and error together with AI.
 
 ## ✨ Features
 
@@ -30,7 +32,7 @@ New expressions are added regularly — especially Modern Slang and the English 
 - 🔀 **Shuffle & Sort** — A-Z, Z-A, oldest / newest first, or random order
 - 🎯 **Card Selection** — Click to select, copy multiple expressions
 - 🤖 **AI Prompt Cards** — Open a card to see the full ready-to-use prompt and a tip
-- 🐾 **Matrix Green Theme** — Dark mode with signature green accent
+- ✨ **Firefly Green Theme** — Dark mode with signature green accent
 - 🌐 **100% Browser-based** — No install, no internet required after load, no ads
 
 ## 🔒 Privacy
@@ -45,10 +47,36 @@ New expressions are added regularly — especially Modern Slang and the English 
 ## 📋 Version
 
 - **Current:** see [Releases](https://github.com/meridi-support/meridilingo/releases) or tap the version number in the app
-- **Entries:** 900+ (expressions + AI prompts)
+- **Entries:** 1,000+ (expressions + AI prompts)
 - **Categories:** 45
 
 ## 🔥 What's New
+
+### 📚 v1.5.4 — 2026-12-23 — Card No. 1,000! 🎉
+- 🎉 Card No. 1,000: **One for the books** — from the record books kept for sports, around 1900
+- ⭐ This week's word: One for the books
+- 🏅 Card No. 1,000 gets a special gold frame (also on This week's word)
+- 🏆 New Milestone tag on Card No. 1,000
+- Changed: search description 900+ → 1,000+ expressions
+- Added 1 expression (999 → 1,000) — thank you for learning with us!
+
+### 🐾 v1.5.3 — 2026-12-16
+- ⭐ This week's word: Copycat — recorded in American English by 1884, from copy + cat
+- 🐾 Animal words +24: Dog-ear, Puppy love, Catnap, Copycat, Hold your horses, Dark horse, Chicken out, Early bird, Wild goose chase, Cold turkey, Pig out, When pigs fly, Monkey business, Busy as a bee, Red herring, Fishy, Crocodile tears, Lone wolf, Curiosity killed the cat, An elephant never forgets, Toe beans, Purr, Don't count your chickens, Like herding cats
+- 👼 Myths & legends +15: Devil's advocate, Guardian angel, Fallen angel, Armageddon, Behemoth, Apocalypse, Pandora's box (it was a jar!), Achilles' heel, Panic, Nemesis, Kamikaze, Kitsune, Oni, Yokai, Man plans, God laughs
+- 🎬 Year-end & TV +5: Scrooge, Let's cross that bridge when we come to it, Idjit & Saving people, hunting things (Supernatural), The truth is out there (The X-Files)
+- 🧹 Removed a duplicate card: Don't push your luck.
+- Added 44 expressions, removed 1 duplicate (956 → 999)
+
+### 🎄 v1.5.2 — 2026-12-10
+- ⭐ This week's word: Bah, humbug! (Scrooge, 'A Christmas Carol', 1843)
+- 🗣 Conversation starters +4 / ⏳ Waiting +4 / 🎄 Winter +6 / 🔐 Scams +4 / 📰 Journalism +2 / 🩹 Winter colds +6 (language note only) / ⬛ Secrets +5 / 🌅 Fresh starts +3
+- Added 34 expressions (922 → 956)
+
+### ⭐ v1.5.1 — 2026-12-03
+- New: ⭐ Word of the Week — one featured card at the top of the list each week
+- New: 🎄 Grinch — this week's word (Dr. Seuss, 1957)
+- Added 1 expression (921 → 922)
 
 ### 💡 v1.5.0 — 2026-11-25
 - New: tap the 💡 on any card to flip it over and read the trivia on the back (smooth 3D flip). Tap ↩ to flip back
@@ -86,7 +114,7 @@ Older updates (v1.3.0 and before) are in [CHANGELOG.md](CHANGELOG.md), the [Rele
 | Tool | Description | Link | Live Demo |
 |------|-------------|------|-----------|
 | 📅 **MeridiMeet** | Multi-Timezone Scheduler — see times in your own zone & add to calendar | [Gumroad (Free)](https://meridius4.gumroad.com/l/meridimeet) / [BOOTH (Free)](https://meridistore.booth.pm/items/8814602) | [meridibrand.com/meet](https://meridibrand.com/meet) |
-| 🐾🪄 **MeridiLingo** | 900+ expressions & AI prompts — Language, Culture, Travel & AI Prompt Vocabulary | [Gumroad (Free)](https://meridius4.gumroad.com/l/meridilingo) / [BOOTH (Free)](https://meridistore.booth.pm/items/8992102) | [meridibrand.com/lingo](https://meridibrand.com/lingo) |
+| 🐾🪄 **MeridiLingo** | 1,000+ expressions & AI prompts — Language, Culture, Travel & AI Prompt Vocabulary | [Gumroad (Free)](https://meridius4.gumroad.com/l/meridilingo) / [BOOTH (Free)](https://meridistore.booth.pm/items/8992102) | [meridibrand.com/lingo](https://meridibrand.com/lingo) |
 | 💻 **MeridiSync** | High-speed snippet manager (Windows) | [Gumroad (&#36;8)](https://meridius4.gumroad.com/l/meridisync) / [BOOTH (¥1,000)](https://meridistore.booth.pm/items/8790105) | [Try Free](https://meridi-support.github.io/meridisync-demo/) |
 | 🌌 **MeridiStars** | Planetarium — 88 constellations, 150 deep-sky objects, camera mode & a journey to the black hole | Free | [meridibrand.com/stars](https://meridibrand.com/stars) |
 | ☁️ **MeridiSkies** | Sky & weather explorer — clouds, lightning, aurora, sky colors & an 11-tab lab | Free | [meridibrand.com/skies](https://meridibrand.com/skies) |
