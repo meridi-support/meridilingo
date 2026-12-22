@@ -1,3 +1,19 @@
+### 📚 v1.5.4 — 2026-12-23
+- 🎉 Card No. 1,000: One for the books — from the record books kept for sports, around 1900
+- ⭐ This week's word: One for the books
+- 🏅 Card No. 1,000 gets a special gold frame (also on This week's word)
+- 🏆 New Milestone tag on Card No. 1,000
+- 📝 Page description: 900+ → 1,000+
+- Added 1 expression (999 → 1,000) — thank you for learning with us!
+
+### 📚 v1.5.4 — 2026-12-23（日本語）
+- 🎉 1,000枚目：One for the books（記録に残る出来事・語り草）— もとはスポーツの記録の本、1900年ごろから
+- ⭐ 今週の言葉：One for the books
+- 🏅 1,000枚目のカードは特別に金色の枠（今週の言葉の枠も）
+- 🏆 1,000枚目に「Milestone」のタグ
+- 📝 ページの説明を「900+」から「1,000+」に
+- 表現を1個追加（999 → 1,000）— いつもありがとうございます
+
 ### 🐾 v1.5.3 — 2026-12-16
 - ⭐ This week's word: Copycat — recorded in American English by 1884, from copy + cat
 - 🐾 Animal words +24: Dog-ear, Puppy love, Catnap, Copycat, Hold your horses, Dark horse, Chicken out, Early bird, Wild goose chase, Cold turkey, Pig out, When pigs fly, Monkey business, Busy as a bee, Red herring, Fishy, Crocodile tears, Lone wolf, Curiosity killed the cat, An elephant never forgets, Toe beans, Purr, Don't count your chickens, Like herding cats
