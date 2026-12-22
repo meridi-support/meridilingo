@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Meridi Lingo</title>
-<meta name="description" content="900+ real-world English expressions and AI prompts by era and category, with quiz mode — slang, idioms, Wasei-Eigo and anime English. Free, no ads. 生きた英語表現を時代とカテゴリで学べる無料の辞典。">
+<meta name="description" content="1,000+ real-world English expressions and AI prompts by era and category, with quiz mode — slang, idioms, Wasei-Eigo and anime English. Free, no ads. 生きた英語表現を時代とカテゴリで学べる無料の辞典。">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
 body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;}
@@ -217,6 +217,30 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0a0a0
 
 
 
+/* ===== v1.5.4: 🏅 Card No. 1,000 — gold frame ===== */
+.card.gold{border:2px solid #d4af37;background:linear-gradient(135deg,#221c0c,#151515 60%);box-shadow:0 0 14px rgba(212,175,55,.25);animation:goldGlow 4s ease-in-out infinite;}
+.card.gold:hover{border-color:#f5d76e;box-shadow:0 6px 26px rgba(245,215,110,.35);}
+.card.gold .card-word{color:#f5d76e;}
+.card.gold::after{content:'🏅 No. 1,000';position:absolute;bottom:10px;right:12px;font-size:.7rem;color:#d4af37;letter-spacing:1px;pointer-events:none;}
+.wotw .box.gold{border-color:#d4af37;background:linear-gradient(135deg,#2a210c,#151515 60%);box-shadow:0 0 18px rgba(212,175,55,.25);}
+.wotw .box.gold .tag{background:#d4af37;}
+@keyframes goldGlow{0%,100%{box-shadow:0 0 10px rgba(212,175,55,.18)}50%{box-shadow:0 0 22px rgba(245,215,110,.40)}}
+@media (prefers-reduced-motion: reduce){.card.gold{animation:none;}}
+
+/* ===== v1.5.5 (ready): 🤝 Card No. 1,001 — cyan frame ===== */
+.card.cyan{border:2px solid #00bcd4;background:linear-gradient(135deg,#0c1f24,#151515 60%);box-shadow:0 0 14px rgba(0,188,212,.25);animation:cyanGlow 4s ease-in-out infinite;}
+.card.cyan:hover{border-color:#4dd0e1;box-shadow:0 6px 26px rgba(77,208,225,.35);}
+.card.cyan .card-word{color:#4dd0e1;}
+.card.cyan::after{content:'🤝 No. 1,001';position:absolute;bottom:10px;right:12px;font-size:.7rem;color:#00bcd4;letter-spacing:1px;pointer-events:none;}
+.wotw .box.cyan{border-color:#00bcd4;background:linear-gradient(135deg,#0c2328,#151515 60%);box-shadow:0 0 18px rgba(0,188,212,.25);}
+.wotw .box.cyan .tag{background:#00bcd4;}
+@keyframes cyanGlow{0%,100%{box-shadow:0 0 10px rgba(0,188,212,.18)}50%{box-shadow:0 0 22px rgba(77,208,225,.40)}}
+@media (prefers-reduced-motion: reduce){.card.cyan{animation:none;}}
+
+/* ===== v1.5.4: 🏆 Milestone tag (No. 1,000 / No. 1,001) ===== */
+.ms-tag{display:inline-block;margin-left:6px;padding:2px 10px;border-radius:10px;font-size:.68rem;font-weight:bold;letter-spacing:1px;color:#0d0d0d;background:#d4af37;vertical-align:middle;}
+.card.cyan .ms-tag{background:#00bcd4;}
+
 /* ===== v1.5.1: ⭐ Word of the Week (experimental) ===== */
 .wotw{margin:0 20px 4px;max-width:1360px}
 .wotw .box{background:linear-gradient(135deg,#132413,#151515 60%);border:1px solid #39ff14;border-radius:14px;padding:16px 18px;position:relative;cursor:pointer}
@@ -285,7 +309,7 @@ body.afterdark .ad-note{display:block;}
   <h1>MeridiLingo</h1>
   <div class="header-right">
     <span class="counter-badge" id="counterBadge">Loading…</span>
-    <span class="version-badge version-clickable" onclick="document.getElementById('changelogModal').classList.add('active')">v1.5.3</span><span class="paw-tap paw-head" title="🐾">🐾</span>
+    <span class="version-badge version-clickable" onclick="document.getElementById('changelogModal').classList.add('active')">v1.5.4</span><span class="paw-tap paw-head" title="🐾">🐾</span>
   </div>
 </div>
 
@@ -333,7 +357,7 @@ body.afterdark .ad-note{display:block;}
 
 <!-- Footer -->
 <div class="footer">
-  MeridiLingo <span class="version-clickable" onclick="document.getElementById('changelogModal').classList.add('active')">v1.5.3</span> | No Ads. No Subscriptions. Just Words. | Meridi Brand<span class="paw-tap" title="🐾">🐾</span>
+  MeridiLingo <span class="version-clickable" onclick="document.getElementById('changelogModal').classList.add('active')">v1.5.4</span> | No Ads. No Subscriptions. Just Words. | Meridi Brand<span class="paw-tap" title="🐾">🐾</span>
 </div>
 <div class="ad-toast" id="adToast">🔓 Secret Menu Unlocked! 🌙</div>
 
@@ -342,6 +366,16 @@ body.afterdark .ad-note{display:block;}
   <div class="changelog-box">
     <button class="changelog-close" onclick="document.getElementById('changelogModal').classList.remove('active')">✕ Close</button>
     <h2>📜 CHANGELOG</h2>
+
+    <h3>📚 v1.5.4 — 2026-12-23</h3>
+    <ul>
+      <li>🎉 Card No. 1,000: One for the books — from the record books kept for sports, around 1900 / 1,000枚目：One for the books（記録に残る出来事）</li>
+      <li>⭐ This week's word: One for the books / 今週の言葉：One for the books</li>
+      <li>🏅 Card No. 1,000 gets a special gold frame (also on This week's word) / 1,000枚目のカードは特別に金色の枠（今週の言葉も）</li>
+      <li>🏆 New Milestone tag on Card No. 1,000 / 1,000枚目に「Milestone」のタグ</li>
+      <li>📝 Page description: 900+ → 1,000+ / ページの説明を「1,000+」に</li>
+      <li>Added 1 expression (999 → 1,000) — thank you for learning with us! / 表現を1個追加（999 → 1,000）— いつもありがとうございます</li>
+    </ul>
 
     <h3>🐾 v1.5.3 — 2026-12-16</h3>
     <ul>
@@ -1462,6 +1496,9 @@ var LINGO_DATA = [
   {"word": "Catnap", "meaning": "A short, light sleep during the day", "example": "I'll take a quick catnap before the party.", "category": "Idioms & Phrases", "era": "1800s", "source": "Everyday", "trivia": "Cats sleep a lot, but often in short, light naps — so a quick doze became a 'catnap'. 日本語なら「うたた寝・ひと眠り」"},
   {"word": "Copycat", "meaning": "Someone who copies what another person does", "example": "Stop being a copycat and find your own style!", "category": "Idioms & Phrases", "era": "1800s", "source": "American English", "trivia": "Recorded in American English by 1884, from copy + cat. Cats sometimes copy each other's behaviour. Also used for crimes that copy a famous one: a 'copycat crime'. 日本語なら「まねっこ」"},
   {"word": "Like herding cats", "meaning": "Trying to organize people (or things) that all want to go their own way", "example": "Planning a family trip is like herding cats.", "category": "Idioms & Phrases", "era": "Modern", "source": "Workplace English", "trivia": "Cats don't follow a leader the way sheep do, so 'herding' them is almost impossible. The phrase became famous through a 2000 TV commercial, 'Cat Herders', that showed cowboys driving a huge herd of cats. Its exact first use is not certain. 日本語なら「まとまらない人たちをまとめる大変さ」"},
+
+  // ===== v1.5.4 (2026-12-23): Card No. 1,000 =====
+  {"word": "One for the books", "frame": "gold", "milestone": "No. 1,000", "meaning": "Something so special or unusual that it deserves to be remembered (or written down)", "example": "Card number 1,000 — that's one for the books!", "category": "Idioms & Phrases", "era": "1900s", "source": "Sports English", "trivia": "It first pointed to the record books kept for sports, then spread to anything unforgettable. Dictionaries date it to around 1900, and sportswriters helped make it popular. 日本語なら「記録に残る出来事」「語り草」"},
   {"word": "Hold your horses", "meaning": "Wait, slow down, be patient", "example": "Hold your horses — the movie doesn't start until eight.", "category": "Idioms & Phrases", "era": "1800s", "source": "American English", "trivia": "From the days of horse-drawn carriages, when drivers had to keep excited horses from bolting. 日本語なら「ちょっと待って・落ち着いて」"},
   {"word": "Dark horse", "meaning": "A surprising winner nobody expected", "example": "The rookie was the dark horse of the tournament.", "category": "Idioms & Phrases", "era": "1800s", "source": "Horse Racing", "trivia": "From horse racing: a horse nobody knew much about. First seen in Benjamin Disraeli's novel 'The Young Duke' (1831), where 'a dark horse which had never been thought of' wins the race. 日本語でもそのまま「ダークホース」"},
   {"word": "Chicken out", "meaning": "To back out because you're scared", "example": "He was going to bungee jump but chickened out at the last second.", "category": "Idioms & Phrases", "era": "1940s", "source": "US Slang", "trivia": "US slang from the early 1940s. Calling a coward 'chicken' is much older — 'hen-hearted' was already an insult in the Middle Ages. 日本語なら「怖じ気づいてやめる」"},
@@ -1708,7 +1745,7 @@ function unlockAfterDark(){
 // Change WOTW to the exact "word" of a card. Shown only on the normal list (not After Dark,
 // not while searching or filtering). The ✕ hides it until the next word.
 // ============================================================
-var WOTW = {word:'Copycat', why:'🐾 Animal words · 動物の言葉'};
+var WOTW = {word:'One for the books', why:'🎉 Card No. 1,000 · 1,000枚目の言葉'};
 function renderWotw(){
     var box = document.getElementById('wotw'); if(!box) return;
     var it = null;
@@ -1717,7 +1754,7 @@ function renderWotw(){
     var busy = AD_ON || currentCategory !== 'all' || currentEra !== 'all' || (currentSearch||'') !== '';
     if(!it || hidden || busy){ box.innerHTML = ''; return; }
     var e = function(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;'); };
-    box.innerHTML = '<div class="box">'
+    box.innerHTML = '<div class="box' + (it.frame ? ' ' + it.frame : '') + '">'
       + '<button class="hide" title="Hide / 閉じる" onclick="wotwHide(event)">✕</button>'
       + '<span class="tag">⭐ WORD OF THE WEEK · 今週の言葉</span><span class="why">' + e(WOTW.why) + '</span>'
       + '<div class="w">' + e(it.word) + '</div><div class="m">' + e(it.meaning) + '</div>'
@@ -1753,10 +1790,10 @@ function renderCards(){
     var html = '';
     filtered.forEach(function(item, idx){
         var hasBack = !!(item.trivia || item.tip);
-        html += '<div class="card" onclick="toggleCard(this, event)">';
+        html += '<div class="card' + (item.frame ? ' ' + item.frame : '') + '" onclick="toggleCard(this, event)">';
         html += '<div class="card-inner"><div class="card-front">';
         html += '<span class="card-era">' + (item.era||'') + '</span>';
-        html += '<div class="card-category">' + (item.category||'') + '</div>';
+        html += '<div class="card-category">' + (item.category||'') + (item.milestone ? ' <span class="ms-tag">🏆 Milestone · ' + item.milestone + '</span>' : '') + '</div>';
         html += '<div class="card-word">' + (item.word||'') + '</div>';
         html += '<div class="card-meaning">' + (item.meaning||'') + '</div>';
         html += '<div class="card-example">' + (item.example||'') + '</div>';
